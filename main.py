@@ -16,11 +16,11 @@ STORY = (
     "Mbah Sastro membuka kotak kayu tua. Di dalamnya tersimpan surat-surat "
     "lama. Ia memotong secarik kertas dari sebuah surat, menempelkannya pada "
     "sobekan itu, lalu mengikat simpul terakhir dengan hati-hati.\n\n"
-    "Senja turun. Kirana berlari di lapangan, layang-layang itu naik, "
-    "menukik, lalu menarik kuat ke arah awan. Angin berdesir, dan sekilas ia "
-    "mendengar tawa kakeknya.\n\n"
-    "Tali itu mengendur. Layang-layang turun perlahan dan mendarat lembut di "
-    "tangannya. Utuh. Miliknya."
+    "Senja turun, langit membara jingga. Kirana berlari di lapangan, "
+    "layang-layang itu melesat naik, menukik, lalu menarik kuat ke arah "
+    "awan. Angin berdesir, dan sekilas ia mendengar tawa kakeknya.\n\n"
+    "Tali itu mengendur. Layang-layang turun perlahan, melayang, dan "
+    "mendarat lembut di tangannya. Utuh. Miliknya."
 )
 
 
